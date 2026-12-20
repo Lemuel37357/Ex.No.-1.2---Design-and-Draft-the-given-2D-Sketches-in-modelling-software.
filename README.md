@@ -24,6 +24,8 @@
    - Bottom-right: (50, -60)
 5. Finally, check that all six hole centres are correctly positioned according to the given dimensions.
 
+![image](https://user-images.githubusercontent.com/113594316/198232594-2187c1c1-4e85-437f-99f7-263bb1a3e968.png)
+
 ### Step 2: Draw Central Geometry
 1. From the centre origin (0,0), draw the innermost circle with a radius of 16 mm (R16).
 2. Draw three more concentric reference circles with radii of 21 mm (R21), 32 mm (R32) and 40 mm (R40).
@@ -31,11 +33,15 @@
 4. Construct six radial slots or spokes within the circular region between R21 and R32.
 5. Make sure all circles and the central web pattern are properly aligned with the origin.
 
+![image](https://user-images.githubusercontent.com/113594316/198232771-48e6582d-4410-430a-a9d4-70e400255580.png)
+
 ### Step 3: Construct Outer Circular Features
 1. Draw circles with a radius of 15 mm (R15) at all six outer hole centres.
 2. At the top-left, top-right, bottom-left and bottom-right positions, draw outer arcs with a radius of 21 mm (R21).
 3. At the middle-left and middle-right positions, draw concentric outer circles with a radius of 20 mm (R20).
 4. Check that all six circles are properly aligned with their respective centre points.
+
+![image](https://user-images.githubusercontent.com/113594316/198232845-1608e574-732c-44b2-9921-39e920b70e2e.png)
 
 ### Step 4: Connect Tangent Lines and Fillets
 1. Draw straight tangent lines connecting the top-left and middle-left outer arcs.
@@ -45,9 +51,15 @@
 5. Repeat the same fillet construction at the bottom by connecting the bottom-left and bottom-right outer arcs.
 6. Finally, check that all tangent lines and fillets are smoothly connected without any gaps or overlaps.
 
+![image](https://user-images.githubusercontent.com/113594316/198232907-8275f39c-9031-4cf4-b0c4-8eb568e477ab.png)
+
 ### Step 5: Final Cleanup & Dimensioning
 1. Trim all overlapping construction geometry to leave a clean outer boundary and inner features.
 2. Apply centerlines, dimensions, hatch/shading, and radius annotations matching the technical drawing.
+
+![image](https://user-images.githubusercontent.com/113594316/198232997-7172a35b-79a2-45e4-88a3-5e741b4d90ce.png)
+
+![image](https://user-images.githubusercontent.com/113594316/198233011-28615257-fc2b-4c81-852a-49722c948e07.png)
 
 ## SKETCH
  ![image](https://user-images.githubusercontent.com/113594316/198233336-dd9f5c19-481b-486a-928a-99c32a732f89.png)
